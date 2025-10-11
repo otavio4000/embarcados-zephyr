@@ -10,7 +10,7 @@ ELF Header:
   Version:                           0x1
   Entry point address:               0x100000
   Start of program headers:          52 (bytes into file)
-  Start of section headers:          820112 (bytes into file)
+  Start of section headers:          814216 (bytes into file)
   Flags:                             0x0
   Size of this header:               52 (bytes)
   Size of program headers:           32 (bytes)
@@ -22,33 +22,33 @@ ELF Header:
 Section Headers:
   [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
   [ 0]                   NULL            00000000 000000 000000 00      0   0  0
-  [ 1] text              PROGBITS        00100000 0000a0 009000 00  AX  0   0  4
-  [ 2] initlevel         PROGBITS        00109000 0090a0 000048 00   A  0   0  4
-  [ 3] device_area       PROGBITS        00109048 0090e8 000050 00   A  0   0  4
-  [ 4] log_const_area    PROGBITS        00109098 009138 000040 00   A  0   0  4
-  [ 5] log_backend_area  PROGBITS        001090d8 009178 000010 00   A  0   0  4
-  [ 6] tbss              NOBITS          001090e8 009188 000004 00 WAT  0   0  4
-  [ 7] rodata            PROGBITS        00109100 0091a0 0019b0 00   A  0   0 32
-  [ 8] bss               NOBITS          0010aac0 00ab50 00ad3c 00  WA  0   0 32
-  [ 9] noinit            NOBITS          00115800 00ab50 005040 00  WA  0   0  8
-  [10] datas             PROGBITS        0011a840 00ab60 000578 00  WA  0   0 32
-  [11] device_states     PROGBITS        0011adb8 00b0d8 000008 00  WA  0   0  1
-  [12] log_mpsc_pbu[...] PROGBITS        0011adc0 00b0e0 000040 00  WA  0   0  4
-  [13] log_msg_ptr_area  PROGBITS        0011ae00 00b120 000004 00  WA  0   0  4
-  [14] k_sem_area        PROGBITS        0011ae04 00b124 000018 00  WA  0   0  4
-  [15] pagetables        PROGBITS        0011ae1c 00b13c 005204 00   A  0   0  1
-  [16] .comment          PROGBITS        00000000 010340 000020 01  MS  0   0  1
-  [17] .debug_aranges    PROGBITS        00000000 010360 001360 00      0   0  8
-  [18] .debug_info       PROGBITS        00000000 0116c0 058d60 00      0   0  1
-  [19] .debug_abbrev     PROGBITS        00000000 06a420 00b374 00      0   0  1
-  [20] .debug_line       PROGBITS        00000000 075794 01d471 00      0   0  1
-  [21] .debug_frame      PROGBITS        00000000 092c08 0041c4 00      0   0  4
-  [22] .debug_str        PROGBITS        00000000 096dcc 007aba 01  MS  0   0  1
-  [23] .debug_loc        PROGBITS        00000000 09e886 01b69f 00      0   0  1
-  [24] .debug_ranges     PROGBITS        00000000 0b9f28 0055f0 00      0   0  8
-  [25] .symtab           SYMTAB          00000000 0bf518 003db0 10     26 274  4
-  [26] .strtab           STRTAB          00000000 0c32c8 004f9f 00      0   0  1
-  [27] .shstrtab         STRTAB          00000000 0c8267 000126 00      0   0  1
+  [ 1] text              PROGBITS        00100000 0000a0 008000 00  AX  0   0  4
+  [ 2] initlevel         PROGBITS        00108000 0080a0 000048 00   A  0   0  4
+  [ 3] device_area       PROGBITS        00108048 0080e8 000050 00   A  0   0  4
+  [ 4] log_const_area    PROGBITS        00108098 008138 000040 00   A  0   0  4
+  [ 5] log_backend_area  PROGBITS        001080d8 008178 000010 00   A  0   0  4
+  [ 6] tbss              NOBITS          001080e8 008188 000004 00 WAT  0   0  4
+  [ 7] rodata            PROGBITS        00108100 0081a0 0019a0 00   A  0   0 32
+  [ 8] bss               NOBITS          00109aa0 009b40 00ad5c 00  WA  0   0 32
+  [ 9] noinit            NOBITS          00114800 009b40 005040 00  WA  0   0  8
+  [10] datas             PROGBITS        00119840 009b40 000578 00  WA  0   0 32
+  [11] device_states     PROGBITS        00119db8 00a0b8 000008 00  WA  0   0  1
+  [12] log_mpsc_pbu[...] PROGBITS        00119dc0 00a0c0 000040 00  WA  0   0  4
+  [13] log_msg_ptr_area  PROGBITS        00119e00 00a100 000004 00  WA  0   0  4
+  [14] k_sem_area        PROGBITS        00119e04 00a104 000018 00  WA  0   0  4
+  [15] pagetables        PROGBITS        00119e1c 00a11c 005204 00   A  0   0  1
+  [16] .comment          PROGBITS        00000000 00f320 000020 01  MS  0   0  1
+  [17] .debug_aranges    PROGBITS        00000000 00f340 001360 00      0   0  8
+  [18] .debug_info       PROGBITS        00000000 0106a0 058a44 00      0   0  1
+  [19] .debug_abbrev     PROGBITS        00000000 0690e4 00b307 00      0   0  1
+  [20] .debug_line       PROGBITS        00000000 0743eb 01d3bb 00      0   0  1
+  [21] .debug_frame      PROGBITS        00000000 0917a8 0041bc 00      0   0  4
+  [22] .debug_str        PROGBITS        00000000 095964 007ab5 01  MS  0   0  1
+  [23] .debug_loc        PROGBITS        00000000 09d419 01b45c 00      0   0  1
+  [24] .debug_ranges     PROGBITS        00000000 0b8878 005578 00      0   0  8
+  [25] .symtab           SYMTAB          00000000 0bddf0 003dc0 10     26 275  4
+  [26] .strtab           STRTAB          00000000 0c1bb0 004fb1 00      0   0  1
+  [27] .shstrtab         STRTAB          00000000 0c6b61 000126 00      0   0  1
 Key to Flags:
   W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
   L (link order), O (extra OS processing required), G (group), T (TLS),
@@ -57,9 +57,9 @@ Key to Flags:
 
 Program Headers:
   Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
-  LOAD           0x0000a0 0x00100000 0x00100000 0x0aab0 0x1a840 RWE 0x20
-  LOAD           0x00ab60 0x0011a840 0x0011a840 0x057e0 0x057e0 RW  0x20
-  TLS            0x009188 0x001090e8 0x001090e8 0x00000 0x00004 R   0x4
+  LOAD           0x0000a0 0x00100000 0x00100000 0x09aa0 0x19840 RWE 0x20
+  LOAD           0x009b40 0x00119840 0x00119840 0x057e0 0x057e0 RW  0x20
+  TLS            0x008188 0x001080e8 0x001080e8 0x00000 0x00004 R   0x4
 
  Section to Segment mapping:
   Segment Sections...

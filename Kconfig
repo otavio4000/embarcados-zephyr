@@ -1,0 +1,15 @@
+menu "Configurações do Projeto LED"
+
+config LED_BLINK_PERIOD_MS
+    int "Período do pisca-pisca do LED (ms)"
+    default 1000
+    help
+      Período em milissegundos para o pisca-pisca no modo digital.
+
+config PWM_FADE_SPEED_MS
+    int "Velocidade do fade PWM (ms)"
+    default 10
+    help
+      Intervalo em ms entre atualizações do duty cycle PWM.
+
+endmenu

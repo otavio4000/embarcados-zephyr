@@ -1,0 +1,31 @@
+/ {
+    aliases {
+        led0 = &led0;
+        sw0 = &button0;
+        pwm_led0 = &pwm_led0;
+    };
+
+    leds {
+        compatible = "gpio-leds";
+        led0: led_0 {
+            gpios = <&gpio0 13 GPIO_ACTIVE_HIGH>; // Ajuste o pino
+            label = "LED principal";
+        };
+    };
+
+    buttons {
+        compatible = "gpio-keys";
+        button0: button_0 {
+            gpios = <&gpio0 11 GPIO_ACTIVE_LOW>; // Ajuste o pino
+            label = "Botão principal";
+        };
+    };
+
+    pwm_leds {
+        compatible = "pwm-leds";
+        pwm_led0: pwm_led_0 {
+            pwms = <&pwm0 0 PWM_MSEC(20) PWM_POLARITY_NORMAL>; // Ajuste o PWM
+            label = "PWM LED";
+        };
+    };
+};

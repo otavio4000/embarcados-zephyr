@@ -1,8 +1,0 @@
-mainmenu "Atividade 1 - Hello World com Timer"
-
-config HELLO_WORLD_TIMER_INTERVAL_MS
-    int "Intervalo do timer em milissegundos"
-    default 1000
-    range 100 10000
-    help
-        Define o intervalo em milissegundos para a mensagem "Hello World"
